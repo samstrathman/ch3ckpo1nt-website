@@ -1,0 +1,26 @@
+---
+layout: default
+title: music
+---
+
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <p id="album-list" class="text-lg">
+            stuff you can listen to:
+        </p>
+        <div class="album-art-container">
+            {% for album in site.albums reversed %}
+            <a class="album-art rotate-link description-show" href="{{ album.url }}">
+                <img src="{{ album.image }}">
+
+            </a>
+            <h class="description-text" id="album-description">{{ album.description }}</h>
+            {% endfor %}
+        </div>
+        <hr class="divider">
+        <p>all of these albums are available to download for free on my <a class="primary-color"
+                href="https://ch3ckpo1nt.bandcamp.com/" target="_blank">bandcamp page</a></p>
+        <br>
+    </div>
+</section>

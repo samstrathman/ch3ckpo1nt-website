@@ -1,0 +1,14 @@
+permalink: pretty
+
+collections:
+  albums:
+    output : true
+    sort_by: release_date
+  
+  hidden_pages:
+    output : true 
+
+exclude:
+      - how-to-update-site.txt
+      - todos.txt
+    

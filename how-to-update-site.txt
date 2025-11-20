@@ -1,0 +1,14 @@
+open terminal and use "cd Desktop/Website\ Stuff/ch3ckpo1nt-website" to get into correct directory
+run "jekyll serve" to create the static html pages
+upload files all files in _site folder to bluehost via ftp (filezilla)
+    est.dfv.mybluehost.me
+    samstrathman@ch3ckpo1nt.com
+    FTP (21), SFTP (22)
+
+to add a new album post do this:
+-create new .md file in the _albums folder (just copy the header from another album file)
+-get two bandcamp embeds, one with 500px width and one with 300px with
+    -for the 500px width give it a class of "bandcamp-big" and the other give a class of "bandcamp-small"
+-if you want to change the highlighted projects on the homepage, find these lines on index.html:
+{% assign thepost = site.albums | find: "title", "threshold" %}
+and change "threshold" to the name of the new album

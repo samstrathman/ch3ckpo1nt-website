@@ -1,0 +1,43 @@
+---
+layout: empty
+---
+<link rel="stylesheet" href="/css/style.css">
+<!-- https://icomoon.io/app/ -->
+<link rel="stylesheet" href="/css/audio_player.css">
+<script src="/js/audio_player.js"></script>
+
+<div id="player">
+    <!-- (PART A) CURRENT SONG IMAGE -->
+    <img id="playImg" src="assets/images/loading.webp">
+
+    <!-- (PART B) CONTROLS  -->
+    <div id="playControls">
+        <!-- (B1) SONG NAME -->
+        <div id="playName">Select A Song</div>
+
+        <!-- (B2) SONG TIME -->
+        <input id="playTimeR" type="range" value="0" min="0" disabled>
+        <div id="playTimeD">
+            <div id="playTimeN">0:00</div>
+            <div id="playTimeT">0:00</div>
+        </div>
+
+        <!-- (B3) LAST, PLAY/PAUSE, NEXT, VOLUME -->
+        <div id="playButtons">
+            <i id="playLast" class="icon-previous2"></i>
+            <i id="playTog" class="icon-play3"></i>
+            <i id="playNext" class="icon-next2"></i>
+            <i id="playVolI" class="icon-volume-high"></i>
+            <input id="playVolR" type="range" min="0" max="1" step="0.1" value="1" disabled>
+        </div>
+    </div>
+
+    <!-- (PART C) PLAYLIST -->
+    <div id="playList">
+        {% for song in page.songs %}
+        <div data-src="{{ song.path }}" data-img="{{ page.album_art }}">{{ song.name }}</div>
+        {% endfor %}
+    </div>
+</div>
+
+{{ content }}
