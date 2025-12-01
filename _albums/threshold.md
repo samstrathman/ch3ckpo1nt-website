@@ -4,7 +4,6 @@ title:  threshold
 image:  /assets/images/threshold-art.png
 description: threshold | a secret hidden album
 release_date: 2024-12-01
-homepage: yes
 ---
 <br>
 track 1/6 - the rest are hidden and need to be found

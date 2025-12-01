@@ -12,10 +12,10 @@ title: home
             </h1>
             <!-- Main highlighted project -->
             <p class="hero-text">
-                i made a secret album. there are 6 tracks in total, but you will have to find them:
+                i just finished up this year's big Project Month™ project:
             </p>
             <div class="featured-project-card-big">
-                {% assign thepost = site.albums | find: "title", "threshold" %}
+                {% assign thepost = site.albums | find: "title", "locations" %}
                 <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                 <p>{{thepost.description}}</p>
             </div>
@@ -37,12 +37,12 @@ title: home
             </p>
             <div class="other-featured-projects">
                 <div class="featured-project-card-small">
-                    {% assign thepost = site.albums | find: "title", "song a week" %}
+                    {% assign thepost = site.albums | find: "title", "threshold" %}
                     <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
                 <div class="featured-project-card-small">
-                    {% assign thepost = site.albums | find: "title", "time frame" %}
+                    {% assign thepost = site.albums | find: "title", "song a week" %}
                     <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
