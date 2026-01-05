@@ -6,9 +6,8 @@ title: music
 <!-- Hero -->
 <section class="hero">
     <div class="container">
-        <p id="album-list" class="text-lg">
-            stuff you can listen to:
-        </p>
+        <h1 id="album-list" class="hero-heading text-xl">stuff you can listen to:</h1>
+        <br>
         <div class="album-art-container">
             {% for album in site.albums reversed %}
             <a class="album-art rotate-link description-show" href="{{ album.url }}">

@@ -8,6 +8,10 @@ collections:
   hidden_pages:
     output : true 
 
+  extras:
+    output : true
+    sort_by: release_date
+
 exclude:
       - how-to-update-site.txt
       - todos.txt

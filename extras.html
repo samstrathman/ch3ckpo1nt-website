@@ -1,0 +1,22 @@
+---
+layout: default
+title: extras
+---
+
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <h1 class="hero-heading text-xl">extras</h1>
+        <br>
+        <div class="container-extras">
+            {% for extras in site.extras reversed %}
+            <div class="featured-project-card-small">
+                <a href="{{ extras.url  }}"><img class="rotate-link" src="{{ extras.image }}"></a>
+                <p>{{extras.description}}</p>
+            </div>
+            {% endfor %}
+        </div>
+        <!-- <hr class="divider"> -->
+        <br>
+    </div>
+</section>

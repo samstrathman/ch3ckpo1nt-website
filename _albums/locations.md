@@ -6,10 +6,6 @@ description: locations | visual album
 release_date: 2025-12-01
 ---
 <br>
-for this year's big november Project Month™ i intended to make a game to go along with the album, but kept running into issues (i have never made a game before and also i lost quite a few days to being sick).  
-i decided to pivot last minute and make a visual album instead, which i think ended up being even better!
-<br>
-<br>
 41.0226, -83.5601  
 44.0108, -88.5425  
 43.8698, -102.2331  

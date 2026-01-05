@@ -1,5 +1,5 @@
 Needs:
--put sam's media list link somewhere!
+-fix the way sams battle game page looks on mobile, make it just disappear entirely?
 
 Wants:
 -increase speed by uploading smaller icon versions of album art instead of the fullsize pngs
@@ -19,5 +19,4 @@ Wants:
     -this will be good when i eventually start making games with a hand-drawn style, very thematic
 -create a mailing list system? 
 -find that youtube video where that guy from the carrion project used my song in his video, reference that on the site maybe?
-
 
