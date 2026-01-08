@@ -9,14 +9,26 @@ title: extras
         <h1 class="hero-heading text-xl">extras</h1>
         <br>
         <div class="container-extras">
-            {% for extras in site.extras reversed %}
+            {% assign filtered_extras = site.extras | where: 'hidden', nil %}
+            {% for extras in filtered_extras reverse %}
             <div class="featured-project-card-small">
-                <a href="{{ extras.url  }}"><img class="rotate-link" src="{{ extras.image }}"></a>
+                <a href="{{ extras.url }}"><img class="rotate-link" src="{{ extras.image }}"></a>
                 <p>{{extras.description}}</p>
             </div>
             {% endfor %}
         </div>
-        <!-- <hr class="divider"> -->
+        <hr class="divider">
+        <div class="hero-buttons">
+            <a href="{% link _extras/sams-media-list.md %}" class="btn btn-center-text rotate-link">sam's media
+                list</a>
+            <a href="{% link _extras/sams-essentials-playlist.md %}" class="btn btn-center-text rotate-link">sam's
+                essentials
+                playlist</a>
+            <a href="{% link _extras/sams-important-videos.md %}" target=”_blank”
+                class="btn btn-center-text rotate-link">sam's
+                important videos</a>
+        </div>
+        <hr class="divider">
         <br>
     </div>
 </section>

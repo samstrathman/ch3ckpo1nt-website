@@ -308,6 +308,13 @@ img {
     width: 170px;
 }
 
+.btn-center-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+}
+
 .btn:hover {
     opacity: 0.8;
     background-color: #C4C5C7;
