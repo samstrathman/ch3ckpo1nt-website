@@ -1,7 +1,7 @@
 ---
 layout: extras
 title:  the cave
-image:  /assets/games/the_cave/screenshots/cave-screenshot1.png
+image:  /assets/games/the_cave/screenshots/cave-screenshot1.PNG
 description: the cave | a short video game about leaving a cave
 release_date: 2026-02-08
 ---
