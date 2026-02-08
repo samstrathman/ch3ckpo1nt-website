@@ -2,7 +2,7 @@
 layout: album
 title:  song a week
 image:  /assets/images/song-a-week-art.png
-description: song a week - a new song every week (sometimes)!
+description: song a week | a new song every week (sometimes)!
 release_date: 2024-08-03
 ---
 <br>
