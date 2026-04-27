@@ -11,4 +11,4 @@ to add a new album post do this:
     -for the 500px width give it a class of "bandcamp-big" and the other give a class of "bandcamp-small"
 -if you want to change the highlighted projects on the homepage, find these lines on index.html:
 {% assign thepost = site.albums | find: "title", "threshold" %}
-and change "threshold" to the name of the new album
+and change "threshold" or whatever to the name of the new album
