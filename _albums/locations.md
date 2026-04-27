@@ -6,6 +6,9 @@ description: locations | visual album
 release_date: 2025-12-01
 ---
 <br>
+this was made in the month of november 2025, as part of my annual Project Month™ series.
+<br>
+<br>
 41.0226, -83.5601  
 44.0108, -88.5425  
 43.8698, -102.2331  
