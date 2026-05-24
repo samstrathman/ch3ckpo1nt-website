@@ -12,10 +12,10 @@ title: home
             </h1>
             <!-- Main highlighted project -->
             <p class="hero-text">
-                i moved across the country and made a video about it:
+                i've been making games this year, here's a strange prototype:
             </p>
             <div class="featured-project-card-big">
-                {% assign thepost = site.albums | find: "title", "locations" %}
+                {% assign thepost = site.extras | find: "title", "orb game" %}
                 <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                 <p>{{thepost.description}}</p>
             </div>
@@ -35,7 +35,7 @@ title: home
             </p>
             <div class="other-featured-projects">
                 <div class="featured-project-card-small">
-                    {% assign thepost = site.albums | find: "title", "threshold" %}
+                    {% assign thepost = site.albums | find: "title", "locations" %}
                     <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
