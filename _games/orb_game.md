@@ -1,5 +1,5 @@
 ---
-layout: extras
+layout: games
 title:  orb game
 image:  /assets/games/orb_game/screenshots/orb_game.png
 description: orb game | a puzzle game (prototype)

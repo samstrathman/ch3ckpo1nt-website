@@ -1,5 +1,5 @@
 ---
-layout: extras
+layout: games
 title:  monster fight
 image:  /assets/games/monster_fight/screenshots/monster_fight.png
 description: monster fight | a game about fighting a monster

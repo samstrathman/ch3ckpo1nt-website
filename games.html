@@ -1,0 +1,25 @@
+---
+layout: default
+title: games
+---
+
+<!-- Hero -->
+<section class="hero">
+    <div class="container">
+        <h1 class="hero-heading text-xl">stuff you can play</h1>
+        <br>
+        <div class="container-extras">
+            <!-- {% assign filtered_games = site.games | where: 'hidden', nil %} -->
+            {% for game in site.games reversed %}
+            <div class="featured-project-card-small">
+                <a href="{{ game.url }}"><img class="rotate-link" src="{{ game.image }}"></a>
+                <p>{{game.description}}</p>
+            </div>
+            {% endfor %}
+        </div>
+        <hr class="divider">
+        <p>you can also find me on <a class="primary-color"
+                href="https://ch3ckpo1nt.itch.io//" target="_blank">itch.io</a></p>
+        <br>
+    </div>
+</section>

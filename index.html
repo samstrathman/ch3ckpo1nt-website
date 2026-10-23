@@ -12,26 +12,27 @@ title: home
             </h1>
             <!-- Main highlighted project -->
             <p class="hero-text">
-                i've been making games this year, here's a strange prototype:
+                i made a game:
             </p>
             <div class="featured-project-card-big">
-                {% assign thepost = site.extras | find: "title", "orb game" %}
+                {% assign thepost = site.games | find: "title", "capsularium" %}
                 <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                 <p>{{thepost.description}}</p>
             </div>
             <hr class="divider">
             <div class="hero-buttons">
                 <a href="/music" class="btn rotate-link">music</a>
-                <a href="/about" class="btn rotate-link">who am i</a>
+                <a href="/games" class="btn rotate-link">games</a>
                 <a href="https://www.youtube.com/channel/UCnrJ23w699u459F7kE8y8qg" target=”_blank”
                     class="btn rotate-link">youtube</a>
                 <a href="/extras" class="btn rotate-link">extras</a>
+                <a href="/about" class="btn rotate-link">who am i</a>
             </div>
             <hr class="divider">
 
             <!-- other two highlighted projects -->
             <p class="hero-text">
-                here are some other things you should check out:
+                here are some other things you can check out:
             </p>
             <div class="other-featured-projects">
                 <div class="featured-project-card-small">
@@ -40,7 +41,7 @@ title: home
                     <p>{{thepost.description}}</p>
                 </div>
                 <div class="featured-project-card-small">
-                    {% assign thepost = site.extras | find: "title", "monster fight" %}
+                    {% assign thepost = site.games | find: "title", "monster fight" %}
                     <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>

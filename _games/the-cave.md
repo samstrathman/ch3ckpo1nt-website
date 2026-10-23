@@ -1,5 +1,5 @@
 ---
-layout: extras
+layout: games
 title:  the cave
 image:  /assets/games/the_cave/screenshots/cave-screenshot1.PNG
 description: the cave | a short video game about leaving a cave

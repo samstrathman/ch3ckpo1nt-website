@@ -1,5 +1,6 @@
-open terminal and use "cd Desktop/Website\ Stuff/ch3ckpo1nt-website" to get into correct directory
+open terminal and use "cd Desktop/ch3ckpo1nt-website" to get into correct directory
 run "jekyll serve" to create the static html pages
+also once you run jekyll serve you can see the website by going to http://127.0.0.1:4000 (or whatever it says after you run that command)
 upload files all files in _site folder to bluehost via ftp (filezilla)
     est.dfv.mybluehost.me
     samstrathman@ch3ckpo1nt.com

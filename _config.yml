@@ -8,6 +8,10 @@ collections:
   hidden_pages:
     output : true 
 
+  games:
+    output : true 
+    sort_by: release_date
+
   extras:
     output : true
     sort_by: release_date

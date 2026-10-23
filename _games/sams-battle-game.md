@@ -1,5 +1,5 @@
 ---
-layout: extras
+layout: games
 title:  sam's battle game
 image:  /assets/extras/sams-battle-game.png
 description: sam's battle game | a two player battle-themed card game
