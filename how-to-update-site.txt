@@ -13,3 +13,6 @@ to add a new album post do this:
 -if you want to change the highlighted projects on the homepage, find these lines on index.html:
 {% assign thepost = site.albums | find: "title", "threshold" %}
 and change "threshold" or whatever to the name of the new album
+
+*update this to have all details at some point
+log into filezilla and copy all files from the _site folder (that's where all the generated html files go after running jekyll serve) to the web server!
