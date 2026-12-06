@@ -6,7 +6,7 @@ description: threshold | a secret hidden album
 release_date: 2024-12-01
 ---
 <br>
-track 1/6 - the rest are hidden and need to be found
+track 1/6 - the rest are hidden and must be found
 <br>
 <br>
 i also made a little video talking about the album <a class="highlight-link text-bold primary-color" href="https://youtu.be/YKNQkctEuoA" target="_blank">here</a>  
