@@ -12,7 +12,7 @@ this is my second video game! i wanted to experiment with a dialouge system (in 
 very proud of this one aesthetically, i know my art leaves a lot to be desired but the combination of on-screen buttons and sound effects (recorded from an actual original gameboy) makes playing this on mobile feel really good. i even exported the in-game music and sound effects in mono for a more authentic feeling!
 <br>
 <br>
-<div class="text-center">you can play it <a class="primary-color" href="\assets\games\monster_fight\monster_fight.html" target="_blank">here!</a></div>
+<div class="text-center">you can play it <a class="primary-color" href="https://ch3ckpo1nt.itch.io/monster-fight" target="_blank">here!</a></div>
 <br>
 <br>
 ![monster fight screenshot1](\assets\games\monster_fight\screenshots\screenshot1.png)
