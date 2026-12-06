@@ -1,14 +1,14 @@
 ---
 layout: empty
 ---
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
 <!-- https://icomoon.io/app/ -->
-<link rel="stylesheet" href="/css/audio_player.css">
-<script src="/js/audio_player.js"></script>
+<link rel="stylesheet" href="{{ '/css/audio_player.css' | relative_url }}">
+<script src="{{ '/js/audio_player.js' | relative_url }}"></script>
 
 <div id="player">
     <!-- (PART A) CURRENT SONG IMAGE -->
-    <img id="playImg" src="assets/images/loading.webp">
+    <img id="playImg" src="{{ 'assets/images/loading.webp' | relative_url }}">
 
     <!-- (PART B) CONTROLS  -->
     <div id="playControls">

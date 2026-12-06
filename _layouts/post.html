@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
 <div class="container-sm">
     <h1>THE BLOG</h1>
 
@@ -12,5 +12,5 @@
         </li>
         {% endfor %}
     </ul>
-    <a href="index.html">go home</a>
+    <a href="{{ 'index.html' | relative_url }}">go home</a>
 </div>
