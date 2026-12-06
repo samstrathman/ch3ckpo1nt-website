@@ -8,7 +8,7 @@ layout: default
     <p class="text-center"> created {{ page.release_date | date: "%-b %-d, %Y" | downcase}}</p>
     <br>
     <div class="hero-buttons">
-        <a href="/games" class=" btn rotate-link">back</a>
+        <a href="{{ '/games' | relative_url }}" class=" btn rotate-link">back</a>
     </div>
     <hr class="divider">
 </div>
