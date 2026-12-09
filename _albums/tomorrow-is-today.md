@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  tomorrow is today
-image:  /assets/images/tomorrow-is-today-art.png
+image:  assets/images/tomorrow-is-today-art.png
 description: tomorrow is today | single
 release_date: 2023-07-04
 ---

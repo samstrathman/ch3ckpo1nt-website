@@ -1,7 +1,7 @@
 ---
 layout: games
 title:  sam's battle game
-image:  /assets/extras/sams-battle-game.png
+image:  assets/extras/sams-battle-game.png
 description: sam's battle game | a two player battle-themed card game
 release_date: 2025-08-04
 ---

@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  time frame
-image:  /assets/images/time-frame-art.png
+image:  assets/images/time-frame-art.png
 description: time frame | single
 release_date: 2024-06-07
 ---

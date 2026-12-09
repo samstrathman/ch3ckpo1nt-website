@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  four
-image:  /assets/images/four-art.png
+image:  assets/images/four-art.png
 description: four | a short ep
 release_date: 2023-04-02
 ---

@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  living life in reverse order
-image:  /assets/images/lliro-art.png
+image:  assets/images/lliro-art.png
 description: living life in reverse order | an electronic/ambient ep
 release_date: 2024-04-08
 ---

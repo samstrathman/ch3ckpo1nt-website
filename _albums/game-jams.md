@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  game jams
-image:  /assets/images/game-jams-art.png
+image:  assets/images/game-jams-art.png
 description: game jams - a collection of small game OSTs
 release_date: 2024-07-27
 ---

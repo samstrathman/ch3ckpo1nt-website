@@ -1,7 +1,7 @@
 ---
 layout: extras
 title:  sam's important videos
-image:  /assets/extras/sams-important-videos.png
+image:  assets/extras/sams-important-videos.png
 description: sam's important videos | a playlist of some of my favorite youtube videos
 release_date: 2026-01-04
 hidden: true

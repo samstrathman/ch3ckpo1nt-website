@@ -1,7 +1,7 @@
 ---
 layout: games
 title:  sam's rhythm game
-image:  /assets/games/sams_rhythm_game/screenshots/sams_rhythm_game.png
+image:  assets/games/sams_rhythm_game/screenshots/sams_rhythm_game.png
 description: sam's rhythm game | a rhythm game
 release_date: 2026-12-01
 ---
@@ -15,7 +15,7 @@ while it's pretty bare bones and only contains two songs, it was a blast to work
 <div class="text-center">you can play it <a class="primary-color" href="https://ch3ckpo1nt.itch.io/sams-rhythm-game" target="_blank">here!</a></div>
 <br>
 <br>
-![rhythm game screenshot1](\assets\games\sams_rhythm_game\screenshots\screenshot1.png)
+![rhythm game screenshot1]({{ "assets\games\sams_rhythm_game\screenshots\screenshot1.png" | relative_url}})
 ![rhythm game screenshot2](\assets\games\sams_rhythm_game\screenshots\screenshot2.png)
 ![rhythm game screenshot3](\assets\games\sams_rhythm_game\screenshots\screenshot3.png)
 <br>

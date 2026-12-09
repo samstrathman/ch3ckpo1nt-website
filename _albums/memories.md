@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  memories
-image:  /assets/images/memories-art.png
+image:  assets/images/memories-art.png
 description: memories | an ambient ep
 release_date: 2023-11-01
 ---

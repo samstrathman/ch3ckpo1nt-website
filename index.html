@@ -15,8 +15,8 @@ title: home
                 i made a rhythm game:
             </p>
             <div class="featured-project-card-big">
-                {% assign thepost = site.games | find: "title", "sam's rhythm game" %}
-                <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
+                {% assign thepost = site.games | where: "title", "sam's rhythm game" | first %}
+                <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                 <p>{{thepost.description}}</p>
             </div>
             <hr class="divider">
@@ -37,12 +37,12 @@ title: home
             <div class="other-featured-projects">
                 <div class="featured-project-card-small">
                     {% assign thepost = site.games | find: "title", "capsularium" %}
-                    <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
+                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
                 <div class="featured-project-card-small">
                     {% assign thepost = site.albums | find: "title", "locations" %}
-                    <a href="{{ thepost.url  }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
+                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
             </div>

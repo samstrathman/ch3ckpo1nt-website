@@ -12,7 +12,7 @@ title: games
             <!-- {% assign filtered_games = site.games | where: 'hidden', nil %} -->
             {% for game in site.games reversed %}
             <div class="featured-project-card-small">
-                <a href="{{ game.url }}"><img class="rotate-link" src="{{ game.image }}"></a>
+                <a href="{{ game.url | relative_url }}"><img class="rotate-link" src="{{ game.image | relative_url }}"></a>
                 <p>{{game.description}}</p>
             </div>
             {% endfor %}

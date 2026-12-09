@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  towers in the dark
-image:  /assets/images/towers-in-the-dark-art.png
+image:  assets/images/towers-in-the-dark-art.png
 description: towers in the dark | unfinished game ost
 release_date: 2023-06-26
 ---

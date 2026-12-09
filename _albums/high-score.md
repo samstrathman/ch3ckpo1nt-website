@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  high score
-image:  /assets/images/high-score-art.png
+image:  assets/images/high-score-art.png
 description: high score | an eclectic album
 release_date: 2023-12-23
 ---

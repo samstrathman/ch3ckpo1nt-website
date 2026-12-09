@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  checkpoint singles
-image:  /assets/images/checkpoint-singles-art.png
+image:  assets/images/checkpoint-singles-art.png
 description: checkpoint singles | the first 5 checkpoint singles
 release_date: 2021-06-11
 ---

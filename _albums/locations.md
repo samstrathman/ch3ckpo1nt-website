@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  locations
-image:  /assets/images/locations-art.png
+image:  assets/images/locations-art.png
 description: locations | visual album
 release_date: 2025-12-01
 ---

@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  checkpoint island
-image:  /assets/images/checkpoint-island-art.png
+image:  assets/images/checkpoint-island-art.png
 description: checkpoint island | a fake video game ost
 release_date: 2023-03-31
 ---

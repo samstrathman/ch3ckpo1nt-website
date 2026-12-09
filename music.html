@@ -10,8 +10,8 @@ title: music
         <br>
         <div class="album-art-container">
             {% for album in site.albums reversed %}
-            <a class="album-art rotate-link description-show" href="{{ album.url }}">
-                <img src="{{ album.image }}">
+            <a class="album-art rotate-link description-show" href="{{ album.url | relative_url }}">
+                <img src="{{ album.image | relative_url }}">
 
             </a>
             <h class="description-text" id="album-description">{{ album.description }}</h>

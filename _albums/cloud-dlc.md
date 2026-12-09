@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  cloud dlc
-image:  /assets/images/cloud-dlc-art.png
+image:  assets/images/cloud-dlc-art.png
 description: cloud dlc | single
 release_date: 2023-02-28
 ---

@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  threshold
-image:  /assets/images/threshold-art.png
+image:  assets/images/threshold-art.png
 description: threshold | a secret hidden album
 release_date: 2024-12-01
 ---

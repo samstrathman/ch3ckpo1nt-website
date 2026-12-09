@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  directions
-image:  /assets/images/directions-art.png
+image:  assets/images/directions-art.png
 description: directions | an experimental ep
 release_date: 2023-09-16
 ---

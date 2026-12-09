@@ -1,7 +1,7 @@
 ---
 layout: album
 title:  peaks
-image:  /assets/images/peaks-art.png
+image:  assets/images/peaks-art.png
 description: peaks | single
 release_date: 2024-02-18
 ---

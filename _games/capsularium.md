@@ -1,7 +1,7 @@
 ---
 layout: games
 title:  capsularium
-image:  /assets/games/capsularium/screenshots/capsularium.png
+image:  assets/games/capsularium/screenshots/capsularium.png
 description: capsularium | a puzzle platformer
 release_date: 2026-10-21
 ---

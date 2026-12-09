@@ -1,7 +1,7 @@
 ---
 layout: extras
 title:  sam's essentials playlist
-image:  /assets/extras/sams-essentials-playlist.png
+image:  assets/extras/sams-essentials-playlist.png
 description: sam's essentials playlist | a spotify playlist of artists i like to listen to
 release_date: 2025-09-07
 hidden: true

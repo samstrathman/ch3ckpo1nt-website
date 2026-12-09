@@ -1,7 +1,7 @@
 ---
 layout: extras
 title:  sam's media list
-image:  /assets/extras/sams-media-list.png
+image:  assets/extras/sams-media-list.png
 description: sam's media list | a master list of all media i've consumed
 release_date: 2023-02-09
 hidden: true
