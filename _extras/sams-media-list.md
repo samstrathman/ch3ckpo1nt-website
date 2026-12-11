@@ -13,5 +13,5 @@ back when i was unemployed i deicded to make a giant spreadsheet of all the medi
 <div class="text-center">you can check it out <a class="primary-color" href="https://docs.google.com/spreadsheets/d/1lHH0HZ_bTFm-8SgTyRPI5NEfjMEEvXeVG4AXbW3TAeI/edit?usp=sharing" target="_blank">here</a></div>
 <br>
 <br>
-![sam's media list](/assets/extras/sams-media-list.png)
+![sam's media list]({{ '/assets/extras/sams-media-list.png' | relative_url }})
 <br>

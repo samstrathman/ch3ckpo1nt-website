@@ -1,7 +1,7 @@
 ---
 layout: games
 title:  the cave
-image:  assets/games/the_cave/screenshots/cave-screenshot1.PNG
+image:  assets/games/the_cave/screenshots/cave-screenshot1.png
 description: the cave | a short video game about leaving a cave
 release_date: 2026-02-08
 ---
@@ -15,7 +15,7 @@ i've had the idea to make a game where you move a little character around on not
 <div class="text-center">you can play it <a class="primary-color" href="\assets\games\the_cave\the-cave.html" target="_blank">here!</a></div>
 <br>
 <br>
-![cave game screenshot1]({{ 'assets\games\the_cave\screenshots\cave-screenshot1.png' | relative_url }})
-![cave game screenshot2]({{ 'assets\games\the_cave\screenshots\cave-screenshot2.png' | relative_url }})
-![cave game screenshot3]({{ 'assets\games\the_cave\screenshots\cave-screenshot3.png' | relative_url }})
+![cave game screenshot1]({{ 'assets/games/the_cave/screenshots/cave-screenshot1.png' | relative_url }})
+![cave game screenshot2]({{ 'assets/games/the_cave/screenshots/cave-screenshot2.png' | relative_url }})
+![cave game screenshot3]({{ 'assets/games/the_cave/screenshots/cave-screenshot3.png' | relative_url }})
 <br>

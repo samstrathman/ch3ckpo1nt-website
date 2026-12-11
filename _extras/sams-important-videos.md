@@ -13,5 +13,5 @@ for the past few years i've been adding any youtube videos that i really like in
 <div class="text-center">you can find it <a class="primary-color" href="https://youtube.com/playlist?list=PLoeKOs9eeocbcpEpIMhBW9XnyDXzVR592&si=jRCgODYdxm2oJFSi" target="_blank">here</a></div>
 <br>
 <br>
-![sam's important videos](/assets/extras/sams-important-videos.png)
+![sam's important videos]({{ '/assets/extras/sams-important-videos.png' | relative_url }})
 <br>

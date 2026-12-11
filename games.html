@@ -9,8 +9,8 @@ title: games
         <h1 class="hero-heading text-xl">stuff you can play</h1>
         <br>
         <div class="container-extras">
-            <!-- {% assign filtered_games = site.games | where: 'hidden', nil %} -->
-            {% for game in site.games reversed %}
+            {% assign sorted_games = site.games | sort: 'release_date' | reverse %}
+            {% for game in sorted_games %}
             <div class="featured-project-card-small">
                 <a href="{{ game.url | relative_url }}"><img class="rotate-link" src="{{ game.image | relative_url }}"></a>
                 <p>{{game.description}}</p>

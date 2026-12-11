@@ -9,7 +9,8 @@ title: music
         <h1 id="album-list" class="hero-heading text-xl">stuff you can listen to:</h1>
         <br>
         <div class="album-art-container">
-            {% for album in site.albums reversed %}
+            {% assign sorted_albums = site.albums | sort: 'release_date' | reverse %}
+            {% for album in sorted_albums reversed %}
             <a class="album-art rotate-link description-show" href="{{ album.url | relative_url }}">
                 <img src="{{ album.image | relative_url }}">
 

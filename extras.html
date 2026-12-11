@@ -9,8 +9,8 @@ title: extras
         <h1 class="hero-heading text-xl">extras</h1>
         <br>
         <div class="container-extras">
-            {% assign filtered_extras = site.extras where: 'hidden', nil %}
-            {% for extras in filtered_extras reverse %}
+            {% assign filtered_extras = site.extras | sort: 'release_date' %}
+            {% for extras in filtered_extras %}
             <div class="featured-project-card-small">
                 <a href="{{ extras.url | relative_url }}"><img class="rotate-link" src="{{ extras.image | relative_url }}"></a>
                 <p>{{extras.description}}</p>
