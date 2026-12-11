@@ -15,7 +15,7 @@ this was my first time trying to expand a prototype, make pixel art, do any sort
 <div class="text-center">you can play it <a class="primary-color" href="https://ch3ckpo1nt.itch.io/capsularium" target="_blank">here!</a></div>
 <br>
 <br>
-![capsularium screenshot1](\assets\games\capsularium\screenshots\screenshot1.png)
-![capsularium screenshot2](\assets\games\capsularium\screenshots\screenshot2.png)
+![capsularium screenshot1]({{ '/assets/games/capsularium/screenshots/screenshot1.png' | relative_url }})
+![capsularium screenshot2](/assets/games/capsularium/screenshots/screenshot2.png)
 ![capsularium screenshot3](\assets\games\capsularium\screenshots\screenshot3.png)
 <br>
