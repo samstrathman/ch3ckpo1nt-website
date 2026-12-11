@@ -16,6 +16,5 @@ this was my first time trying to expand a prototype, make pixel art, do any sort
 <br>
 <br>
 ![capsularium screenshot1]({{ 'assets/games/capsularium/screenshots/screenshot1.png' | relative_url }})
-![capsularium screenshot2](/assets/games/capsularium/screenshots/screenshot2.png)
-![capsularium screenshot3](\assets\games\capsularium\screenshots\screenshot3.png)
-<br>
+![capsularium screenshot2]({{ 'assets/games/capsularium/screenshots/screenshot2.png' | relative_url }})
+![capsularium screenshot3]({{ 'assets/games/capsularium/screenshots/screenshot3.png' | relative_url }})

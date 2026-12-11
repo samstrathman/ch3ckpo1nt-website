@@ -15,7 +15,7 @@ immediately after coming up with that mechanic i started brainstorming all the w
 <div class="text-center">you can play it <a class="primary-color" href="\assets\games\orb_game\index.html" target="_blank">here!</a></div>
 <br>
 <br>
-![orb game screenshot1](\assets\games\orb_game\screenshots\screenshot1.png)
-![orb game screenshot2](\assets\games\orb_game\screenshots\screenshot2.png)
-![orb game screenshot3](\assets\games\orb_game\screenshots\screenshot3.png)
+![orb game screenshot1]({{ 'assets/games/orb_game/screenshots/screenshot1.png' | relative_url }})
+![orb game screenshot2]({{ 'assets/games/orb_game/screenshots/screenshot2.png' | relative_url }})
+![orb game screenshot3]({{ 'assets/games/orb_game/screenshots/screenshot3.png' | relative_url }})
 <br>

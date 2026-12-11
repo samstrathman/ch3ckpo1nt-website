@@ -15,7 +15,7 @@ very proud of this one aesthetically, i know my art leaves a lot to be desired b
 <div class="text-center">you can play it <a class="primary-color" href="https://ch3ckpo1nt.itch.io/monster-fight" target="_blank">here!</a></div>
 <br>
 <br>
-![monster fight screenshot1](\assets\games\monster_fight\screenshots\screenshot1.png)
-![monster fight screenshot2](\assets\games\monster_fight\screenshots\screenshot2.png)
-![monster fight screenshot3](\assets\games\monster_fight\screenshots\screenshot3.png)
+![monster fight screenshot1]({{ 'assets/games/monster_fight/screenshots/screenshot1.png' | relative_url }})
+![monster fight screenshot2]({{ 'assets/games/monster_fight/screenshots/screenshot2.png' | relative_url }})
+![monster fight screenshot3]({{ 'assets/games/monster_fight/screenshots/screenshot3.png' | relative_url }})
 <br>
