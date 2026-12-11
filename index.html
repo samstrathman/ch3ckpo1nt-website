@@ -37,12 +37,12 @@ title: home
             <div class="other-featured-projects">
                 <div class="featured-project-card-small">
                     {% assign thepost = site.games | find: "title", "capsularium" %}
-                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
+                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image | relative_url }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
                 <div class="featured-project-card-small">
                     {% assign thepost = site.albums | find: "title", "locations" %}
-                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image }}"></a>
+                    <a href="{{ thepost.url | relative_url }}"><img class="rotate-link" src="{{ thepost.image | relative_url }}"></a>
                     <p>{{thepost.description}}</p>
                 </div>
             </div>

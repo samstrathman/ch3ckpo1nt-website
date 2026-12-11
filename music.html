@@ -10,7 +10,7 @@ title: music
         <br>
         <div class="album-art-container">
             {% assign sorted_albums = site.albums | sort: 'release_date' | reverse %}
-            {% for album in sorted_albums reversed %}
+            {% for album in sorted_albums %}
             <a class="album-art rotate-link description-show" href="{{ album.url | relative_url }}">
                 <img src="{{ album.image | relative_url }}">
 
