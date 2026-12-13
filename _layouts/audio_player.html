@@ -35,7 +35,7 @@ layout: empty
     <!-- (PART C) PLAYLIST -->
     <div id="playList">
         {% for song in page.songs %}
-        <div data-src="{{ song.path }}" data-img="{{ page.album_art }}">{{ song.name }}</div>
+        <div data-src="{{ 'song.path' | relative_url }}" data-img="{{ 'page.album_art' | relative_url }}">{{ song.name }}</div>
         {% endfor %}
     </div>
 </div>

@@ -48,7 +48,26 @@ track 24: Cerebral Frenzy - a submission for the Bullet Hell Jam 6 (josepvalls.i
 track 25: Blooming Together - a submission for the thatgamecompany x Coreblazer Jam 2025 (josepvalls.itch.io/blooming)
 <br>
 <br>
-my favorite track: dog_game_bgmusic_piano 
+tracks 26-27: The Cave - a small game made by me! (see games page)
+<br>
+<br>
+track 28: Dragon Stock Market - a self-imposed weekend game jam i participated in with real irl friends. i think someone plans to make a web playable version of it at some point, if that happens i'll add the link here!
+<br>
+<br>
+tracks 29-32: Haiku Hike - a submission for the Unlikely Collaborators™ Game Jam
+(josepvalls.itch.io/haikuhike)
+<br>
+<br>
+track 33: Monster Fight - another small game made by me! (see games page)
+<br>
+<br>
+track 34: Orb Game - my thrid small game this year! (see games page)
+<br>
+<br>
+tracks 35-36: Capsularium - my fourth small game this year! (see games page)
+<br>
+<br>
+my favorite track: dragon_stock_market_bgmusic 
 <br>
 <br>
 <iframe class="bandcamp-big" style="border: 0; width: 500px; height: 936px;" src="https://bandcamp.com/EmbeddedPlayer/album=779091329/size=large/bgcol=ffffff/linkcol=63b2cc/transparent=true/" seamless><a href="https://ch3ckpo1nt.bandcamp.com/album/game-jams">game jams by checkpoint</a></iframe>
