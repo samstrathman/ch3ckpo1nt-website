@@ -1,3 +1,5 @@
+---
+---
 var player = {
   // (PART A) PROPERTIES
   // (A1) HTML ELEMENTS
@@ -81,7 +83,7 @@ var player = {
     if (!player.pAud.paused) { player.pAud.pause(); }
 
     // (D2) LOCK INTERFACE
-    player.hImg.src = "/assets/audio_player_files/audio-player-loading.webp";
+    player.hImg.src = "{{ '/assets/audio_player_files/audio-player-loading.webp' | relative_url }}";
     player.hName.innerHTML = "loading...";
     player.hTimeR.disabled = true;
     player.pSeek = false;
