@@ -1,3 +1,5 @@
+---
+---
 /* (PART A) WHOLE PAGE */
 #player, #playTimeD, #playButtons { display: flex; }
 
@@ -40,11 +42,11 @@
 /* (D4) ICOMOON - https://icomoon.io/ */
 @font-face {
   font-family: icomoon;
-  src: url(/assets/audio_player_files/fonts/icomoon.eot?d3ybsy);
-  src: url(/assets/audio_player_files/fonts/icomoon.eot?d3ybsy#iefix) 
-  format('embedded-opentype'),url(/assets/audio_player_files/fonts/icomoon.ttf?d3ybsy) 
-  format('truetype'),url(/assets/audio_player_files/fonts/icomoon.woff?d3ybsy) 
-  format('woff'),url(/assets/audio_player_files/fonts/icomoon.svg?d3ybsy#icomoon) 
+  src: url({{ '/assets/audio_player_files/fonts/icomoon.eot?d3ybsy' | relative_url }});
+  src: url({{ '/assets/audio_player_files/fonts/icomoon.eot?d3ybsy#iefix' | relative_url }}) 
+  format('embedded-opentype'),url({{ '/assets/audio_player_files/fonts/icomoon.ttf?d3ybsy' | relative_url }}) 
+  format('truetype'),url({{ '/assets/audio_player_files/fonts/icomoon.woff?d3ybsy' | relative_url }}) 
+  format('woff'),url({{ '/assets/audio_player_files/fonts/icomoon.svg?d3ybsy#icomoon' | relative_url }}) 
   format('svg');
   font-weight:400;
   font-style:normal;
